@@ -1,0 +1,20 @@
+{
+  "name": "navigator-qa",
+  "version": "1.0.0",
+  "description": "My qa test vif Cypress for Navigator",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Argen",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^8.3.1",
+    "cypress": "^13.6.1"
+  },
+  "dependencies": {
+    "faker": "^5.5.3",
+    "moment": "^2.29.4",
+    "pnpm": "^8.10.3"
+  }
+}
